@@ -1,0 +1,980 @@
+BELLISTRIPS — COMPLETE APPLICATION REDESIGN & SYSTEM UPGRADE
+
+PROJECT MISSION
+
+You are acting as a senior UI/UX designer, product architect, full-stack engineer, backend security specialist and quality assurance engineer.
+
+Your task is to completely transform the existing BellisTrips application into a premium, modern, reliable, production-ready campus delivery platform.
+
+This is NOT a simple colour change, theme adjustment or homepage redesign.
+
+I want a comprehensive redesign of the ENTIRE APPLICATION, including every customer-facing page, every interaction, the administrator experience, the reward system, notifications, order management and all underlying business logic.
+
+Study all attached screenshots carefully.
+
+DESIGN REFERENCE INSTRUCTIONS
+
+- Screenshot 1 is the PRIMARY DESIGN REFERENCE. Reproduce its visual language, layout philosophy, spacing, card design, typography, image presentation, lighting, navigation and overall premium feeling as closely as possible.
+- Screenshots 2, 3 and 4 represent the CURRENT BELLISTRIPS APPLICATION. They show the existing features, content and business functionality that must be retained and improved.
+
+IMPORTANT: Do not copy the Indian restaurant branding, Indian location, rupee currency, sample user identity or Indian-specific content from the first reference.
+
+Recreate its design language for BellisTrips, using Kenyan locations, Kenyan food, Kenyan currency and BellisTrips branding.
+
+The final result must look like a professionally designed commercial application, not an AI-generated template.
+
+---
+
+PART 1: COMPLETE VISUAL REDESIGN
+
+1.1 New design identity
+
+Adopt the premium dark restaurant application aesthetic shown in Screenshot 1.
+
+Use the following visual direction:
+
+- Primary background: deep charcoal and near-black.
+- Secondary surfaces: sophisticated dark grey and warm graphite.
+- Accent colours: warm amber, golden yellow and controlled orange.
+- Primary text: clean white.
+- Secondary text: muted grey.
+- Borders: subtle dark grey or understated golden outlines.
+- Buttons: refined amber/golden gradients where appropriate.
+- Cards: rounded, professionally structured cards with subtle shadows.
+- Icons: consistent modern icons, not random emoji.
+- Animations: smooth, lightweight and purposeful.
+
+The application should feel premium, warm, energetic and trustworthy.
+
+Avoid excessive brightness, childish styling, overcrowded cards, unnecessary outlines and oversized elements.
+
+Do not use handwritten fonts throughout the application. Replace them with professional typography such as Inter, Manrope or another suitable modern font.
+
+Establish a consistent typography system for:
+
+- Main headings.
+- Section headings.
+- Product names.
+- Descriptions.
+- Prices.
+- Buttons.
+- Labels.
+- Navigation.
+- Notifications.
+
+1.2 Exact design philosophy
+
+Study Screenshot 1 and reproduce its:
+
+1. Premium dark interface.
+2. Large, attractive food photography.
+3. Modern search bar.
+4. Carefully arranged food categories.
+5. Featured promotional banner.
+6. Horizontally scrollable product cards.
+7. Elegant restaurant and meal information.
+8. Beautiful product-detail presentation.
+9. Modern bottom navigation.
+10. Consistent spacing, corner radii and visual hierarchy.
+
+Make the interface responsive and optimized for Android phones, iPhones, tablets and desktop screens.
+
+Do not simply insert screenshots as backgrounds. Build actual functional interface components.
+
+---
+
+PART 2: REDESIGN EVERY APPLICATION PAGE
+
+Do not stop after redesigning the homepage.
+
+Audit the existing application and redesign all existing routes, screens, modals, drawers and user journeys.
+
+2.1 HOME PAGE
+
+Create an attractive homepage inspired by Screenshot 1.
+
+Include:
+
+- BellisTrips branding.
+- Personalized greeting.
+- Current delivery location or campus.
+- Notification icon with unread badge.
+- Profile avatar.
+- Elegant food and service search.
+- Food categories.
+- Featured meals.
+- Popular meals.
+- Nearby kitchens.
+- Recommended restaurants.
+- Student deals.
+- Promotional banners.
+- Errands and campus dispatch.
+- Shop pickups.
+- Recently viewed items.
+- Frequently ordered meals.
+
+Create a strong visual hierarchy.
+
+The homepage must immediately communicate:
+
+BellisTrips — Food. Errands. Campus Life.
+
+2.2 FOOD PAGE
+
+Create a complete food discovery experience.
+
+Include categories such as:
+
+- All.
+- Breakfast.
+- Rice.
+- Ugali.
+- Chapati.
+- Beef.
+- Chicken.
+- Snacks.
+- Fast Food.
+- Drinks.
+- Other available meal categories.
+
+Allow customers to filter meals by:
+
+- Price.
+- Restaurant.
+- Food category.
+- Availability.
+- Popularity.
+- Ratings.
+- Delivery time.
+
+Use attractive food cards with:
+
+- Real food photograph.
+- Meal name.
+- Restaurant name.
+- Price in KSh.
+- Rating, where genuine rating data exists.
+- Estimated delivery time.
+- Availability.
+- Add-to-cart button.
+- Favourite button.
+
+2.3 KITCHEN / RESTAURANT DETAILS
+
+Create beautiful individual restaurant pages.
+
+Display:
+
+- Restaurant cover photograph.
+- Restaurant name and location.
+- Opening hours.
+- Current availability.
+- Genuine ratings and reviews.
+- Estimated delivery time.
+- Delivery charges.
+- Food categories.
+- Complete menu.
+- Popular meals.
+- Restaurant information.
+
+2.4 MEAL DETAILS PAGE
+
+Follow the detailed product presentation in Screenshot 1.
+
+Include:
+
+- Large, realistic food photograph.
+- Meal name.
+- Description.
+- Price.
+- Restaurant.
+- Genuine reviews.
+- Estimated delivery time.
+- Portion or size selection where supported.
+- Available customizations.
+- Additional ingredients.
+- Quantity selector.
+- Add-to-cart button.
+
+Make sure all customizations and additional charges are reflected correctly in the final cart price.
+
+2.5 ERRANDS AND CAMPUS DISPATCH
+
+Redesign the errands experience to look equally premium.
+
+Include:
+
+- Schedule a delivery.
+- Send or collect a parcel.
+- Shop pickups.
+- Supermarket purchases.
+- Chemist pickups where legally and operationally supported.
+- Kiosk purchases.
+- Campus-to-campus deliveries.
+- Custom errands.
+
+Provide a clear booking workflow.
+
+Customers should enter pickup location, destination, item description, contact details and any relevant instructions.
+
+Show estimated charges before submission.
+
+2.6 SHOP PICKUPS
+
+Create an elegant shopping and pickup interface.
+
+Customers should be able to request products from:
+
+- Supermarkets.
+- Retail shops.
+- Kiosks.
+- Campus vendors.
+- Other supported businesses.
+
+Include item descriptions, quantities, estimated costs and delivery charges.
+
+2.7 CART
+
+Redesign the shopping cart.
+
+Include:
+
+- Product photographs.
+- Product names.
+- Restaurant or shop.
+- Quantities.
+- Individual prices.
+- Delivery charges.
+- Applicable discounts.
+- Subtotal.
+- Total amount.
+- Remove and edit options.
+
+Ensure cart calculations are accurate and cannot be manipulated by changing frontend values.
+
+2.8 CHECKOUT
+
+Create a secure, simple checkout experience.
+
+Include:
+
+- Customer details.
+- Delivery location.
+- Contact number.
+- Order summary.
+- Payment method.
+- Delivery fee.
+- Promo code.
+- Final payable amount.
+- Order confirmation.
+
+Preserve existing payment integrations. Do not replace working payment functionality with simulated payment success.
+
+2.9 ORDER TRACKING
+
+Build an attractive real-time order tracking interface.
+
+Include appropriate order statuses:
+
+- Order received.
+- Awaiting confirmation.
+- Confirmed.
+- Preparing.
+- Ready for pickup.
+- Out for delivery.
+- Delivered.
+- Cancelled.
+
+Display timestamps, relevant notifications and delivery information.
+
+Only show accurate statuses received from the backend.
+
+2.10 REWARDS / POINTS WALLET
+
+Completely redesign the rewards page.
+
+Display:
+
+- Available points.
+- Pending points.
+- Total lifetime points.
+- Points earned.
+- Points redeemed.
+- Transaction history.
+- Reward rules.
+- Eligible referral rewards.
+
+Create an attractive rewards dashboard with clear explanations.
+
+Customers should never mistake pending points for spendable points.
+
+2.11 NOTIFICATIONS
+
+Build a dedicated notification centre.
+
+Include:
+
+- Order updates.
+- Payment confirmations.
+- Reward approvals.
+- Promotional offers.
+- Student deals.
+- Referral updates.
+- Service announcements.
+- Important account alerts.
+
+Provide unread indicators, timestamps, notification categories and mark-as-read functionality.
+
+2.12 ORDER HISTORY
+
+Display previous orders with:
+
+- Order number.
+- Date.
+- Products.
+- Amount paid.
+- Order status.
+- Reward points earned.
+- Reorder option.
+- Receipt or order details.
+
+2.13 PROFILE
+
+Create a professional profile page.
+
+Include:
+
+- Profile photo.
+- Customer information.
+- Saved addresses.
+- Campus/location preferences.
+- Payment preferences.
+- Notification preferences.
+- Order history.
+- Rewards.
+- Help and support.
+- Privacy settings.
+- Logout.
+
+---
+
+PART 3: REAL FOOD PHOTOGRAPHY — VERY IMPORTANT
+
+One of the biggest problems with the current application is the repeated, artificial-looking and obviously AI-generated food imagery.
+
+Completely replace the existing duplicated food images.
+
+I want authentic, appetising photographs of actual food.
+
+Image sourcing requirements
+
+Use Google Image Search to discover suitable real food photographs, but use original image sources that permit reuse, such as:
+
+- Unsplash.
+- Pexels.
+- Properly licensed restaurant photographs.
+- Restaurant-owned photographs.
+- Approved food photography libraries.
+
+Verify usage permissions and attribution requirements.
+
+Do not simply scrape Google Images thumbnails or hotlink unstable search-result URLs.
+
+Where possible, download and optimize approved images and host them in Firebase Storage or the application's existing image storage system.
+
+Food photography requirements
+
+Every meal must have its own appropriate photograph.
+
+Examples:
+
+- Pilau: authentic Kenyan-style pilau served on a plate.
+- Rice and beef: rice accompanied by properly presented beef stew.
+- Chapati and beans: authentic Kenyan chapati and bean stew.
+- Ugali and sukuma wiki: traditional Kenyan ugali and greens.
+- Ugali and beef: properly presented ugali and beef stew.
+- Chips: realistic golden French fries.
+- Chicken: authentic fried or grilled chicken.
+- Burger: realistic commercial burger photography.
+- Samosas: actual samosas.
+- Mandazi: actual Kenyan mandazi.
+- Tea and breakfast: authentic breakfast presentation.
+
+Do not use the same image for different meals.
+
+Do not use a burger photograph for chicken, pilau or other dishes.
+
+Do not repeat one generic restaurant photograph across every restaurant.
+
+Use a unique image mapping for each product and restaurant.
+
+Image quality
+
+- Use high-resolution photographs.
+- Optimize image sizes for mobile performance.
+- Maintain consistent image aspect ratios.
+- Use appropriate cropping.
+- Use subtle overlays only where text needs contrast.
+- Provide meaningful fallback images when an image fails.
+- Avoid broken images and placeholder graphics.
+
+If a suitable real photograph cannot be verified, do not invent a real-world source. Flag the missing asset for administrator replacement.
+
+---
+
+PART 4: COMPLETE REWARDS SYSTEM REBUILD
+
+THIS IS A CRITICAL BUSINESS REQUIREMENT.
+
+The current application awards 5 points immediately when a customer places an order, without proper administrator confirmation.
+
+This creates an opportunity for customers to manipulate the rewards system.
+
+Completely rebuild the reward architecture.
+
+4.1 Reward rules
+
+Maintain the existing reward structure:
+
+- +5 points for every eligible successful order.
+- +15 points for every successful referral, subject to the existing referral eligibility rules.
+
+Do not award points simply because an order was submitted.
+
+4.2 Required order-to-reward workflow
+
+STEP 1: Customer places an order.
+
+The order is saved in the database.
+
+No available points are awarded.
+
+STEP 2: Order progresses through the delivery workflow.
+
+The customer can see the order status.
+
+STEP 3: Order is marked delivered or completed.
+
+The system calculates the eligible 5 reward points.
+
+These points enter PENDING status.
+
+STEP 4: Administrator reviews the transaction.
+
+The administrator must be able to inspect:
+
+- Customer.
+- Order ID.
+- Order amount.
+- Payment status.
+- Delivery status.
+- Order date.
+- Previous reward transactions.
+- Potential duplicate or suspicious activity.
+
+STEP 5: Administrator approves or rejects the reward.
+
+APPROVE:
+
+- Credit 5 points to the customer's available wallet.
+- Record the approval.
+- Update the transaction history.
+- Notify the customer.
+
+REJECT:
+
+- Do not credit available points.
+- Record the rejection reason.
+- Notify the customer appropriately.
+
+4.3 Administrator reward dashboard
+
+Create a dedicated reward management section inside the admin dashboard.
+
+Include:
+
+- Pending reward approvals.
+- Approved rewards.
+- Rejected rewards.
+- Total points issued.
+- Customer reward history.
+- Search by customer.
+- Search by order ID.
+- Filter by date.
+- Filter by status.
+- Individual approval and rejection controls.
+- Bulk review functionality where appropriate.
+
+Every approval and rejection must record the administrator identity, timestamp and reason.
+
+4.4 Security architecture
+
+This is extremely important.
+
+Never trust the frontend to award or approve points.
+
+Implement all reward operations through secure server-side functions.
+
+Use a server-controlled transaction ledger.
+
+Suggested reward transaction fields:
+
+- transaction_id.
+- customer_id.
+- order_id.
+- points.
+- transaction_type.
+- status.
+- created_at.
+- reviewed_at.
+- reviewed_by.
+- rejection_reason.
+
+Use appropriate statuses:
+
+PENDING, APPROVED, REJECTED, REVERSED.
+
+Implement the following protections:
+
+1. One eligible reward transaction per order.
+2. Unique database constraints or equivalent idempotency protection.
+3. Server-side verification of order completion.
+4. Server-side verification of payment where applicable.
+5. Authorization checks for every administrator action.
+6. Customers cannot approve their own rewards.
+7. Customers cannot modify their points balance directly.
+8. Customers cannot submit arbitrary points values.
+9. Prevent repeated API requests from creating duplicate rewards.
+10. Maintain an immutable audit trail.
+11. Prevent unauthorized balance adjustments.
+12. Log suspicious activity.
+
+Use database transactions or equivalent atomic operations when crediting approved points.
+
+The customer's available points must always be calculated from valid, approved ledger entries.
+
+If an administrator reverses an incorrectly approved reward, record a reversal transaction rather than silently deleting the original transaction.
+
+4.5 Referral rewards
+
+Rebuild the referral reward system with similar protections.
+
+A referral must be genuine and meet the application's eligibility requirements.
+
+Do not award 15 points merely because someone entered a referral code.
+
+Verify:
+
+- Referrer.
+- Referred customer.
+- Eligible qualifying activity.
+- Referral attribution.
+- Duplicate accounts or suspicious patterns.
+- Whether the referral reward has already been issued.
+
+Require administrator approval before the 15 points become spendable.
+
+---
+
+PART 5: ADMIN DASHBOARD UPGRADE
+
+Do not redesign only the customer application.
+
+Improve the administrator dashboard to support the new platform.
+
+Create clear sections for:
+
+1. Overview.
+2. Orders.
+3. Customers.
+4. Restaurants and kitchens.
+5. Meals and products.
+6. Errands.
+7. Shop pickups.
+8. Payments.
+9. Reward approvals.
+10. Referral management.
+11. Promotions and discounts.
+12. Notifications.
+13. Reviews.
+14. Reports and analytics.
+15. Staff and administrator permissions.
+16. Audit logs.
+17. Application settings.
+
+Admin overview
+
+Display relevant operational statistics:
+
+- Total orders.
+- Pending orders.
+- Completed orders.
+- Cancelled orders.
+- Total sales.
+- Pending payments.
+- Active customers.
+- Pending reward approvals.
+- Points issued.
+- Popular meals.
+- Most active kitchens.
+
+Use accurate live database information, not hardcoded demonstration statistics.
+
+Administrator permissions
+
+Implement role-based access control.
+
+Differentiate between:
+
+- Super administrator.
+- Administrator.
+- Order manager.
+- Kitchen manager.
+- Support staff.
+
+Only authorized roles should access sensitive operations.
+
+Reward approvals, financial adjustments and account administration must be permission-controlled.
+
+---
+
+PART 6: SMART NOTIFICATIONS AND ALERTS
+
+Make BellisTrips feel active, responsive and engaging.
+
+Introduce a comprehensive notification system.
+
+However, DO NOT generate fake orders, fake customer activity, fake reviews or false scarcity messages.
+
+Notifications must be based on real events, scheduled promotions or clearly labelled announcements.
+
+Customer notifications
+
+Examples:
+
+ORDER:
+
+- "Your order has been received. We're getting things ready!"
+- "Good news! Your kitchen has confirmed your order."
+- "Your meal is being prepared."
+- "Your delivery is on its way!"
+- "Enjoy your meal! Your order has been delivered."
+
+REWARDS:
+
+- "You've earned 5 BellisTrips points!"
+- "Your 5 points are awaiting administrator approval."
+- "Your reward has been approved. Your points are now available!"
+- "Your reward request needs further review."
+
+PROMOTIONS:
+
+- "Hungry? Your next favourite meal is just a few taps away."
+- "Student deals are waiting for you!"
+- "Discover what's cooking around campus."
+- "More convenience, less campus hustle."
+
+ERRANDS:
+
+- "Your campus dispatch request has been received."
+- "Your pickup request is being processed."
+- "Your delivery has been completed."
+
+ACCOUNT:
+
+- "Welcome to BellisTrips!"
+- "Your profile has been updated successfully."
+- "Remember to complete your delivery details."
+
+Notification behaviour
+
+Implement:
+
+- Push notifications where supported.
+- In-app notifications.
+- Notification badges.
+- Unread counters.
+- Notification preferences.
+- Event-triggered notifications.
+- Scheduled promotional notifications.
+- Deep links to relevant orders or pages.
+
+Create a tasteful rotating promotional message area on the homepage.
+
+Messages may rotate at appropriate intervals, but must not interrupt the customer or create artificial activity.
+
+Allow administrators to create and schedule announcements.
+
+---
+
+PART 7: ADDITIONAL PREMIUM FEATURES
+
+Introduce useful features that improve the customer experience without making the application unnecessarily complicated.
+
+7.1 Smart search
+
+Implement search across:
+
+- Meals.
+- Restaurants.
+- Food categories.
+- Errands.
+- Shops.
+
+Include relevant suggestions and recent searches.
+
+7.2 Favourites
+
+Allow customers to save favourite meals and restaurants.
+
+7.3 Reorder
+
+Customers should be able to quickly reorder previous purchases.
+
+Check availability and current prices before adding items.
+
+7.4 Student deals
+
+Create a dedicated promotional section.
+
+Support:
+
+- Discounted meals.
+- Limited-time offers.
+- Special restaurant combos.
+- Promo codes.
+- Eligible customer discounts.
+
+Do not advertise discounts that are not configured and available.
+
+7.5 Referral centre
+
+Create an attractive referral page with:
+
+- Unique referral code.
+- Share button.
+- Referral status.
+- Successful referrals.
+- Pending referral rewards.
+- Approved referral rewards.
+
+7.6 Saved locations
+
+Allow customers to save commonly used delivery locations such as:
+
+- Hostels.
+- Campus gates.
+- Lecture halls.
+- Residential addresses.
+- Other supported locations.
+
+7.7 Help and support
+
+Create an accessible support section.
+
+Include FAQs, contact options, order-related support and a way to report problems.
+
+7.8 Loading and empty states
+
+Design beautiful loading skeletons, empty carts, empty order histories, no-results pages, error screens and offline states.
+
+Never leave customers looking at blank screens or unfinished components.
+
+---
+
+PART 8: TECHNICAL IMPLEMENTATION AND DATA INTEGRITY
+
+Before making changes, inspect the complete existing codebase.
+
+Identify:
+
+- Existing frontend framework.
+- Existing backend.
+- Database structure.
+- Authentication.
+- Payment integration.
+- Existing API endpoints.
+- Admin dashboard.
+- Storage system.
+- Notification services.
+- Existing business logic.
+
+Preserve working integrations.
+
+Do not unnecessarily replace the application's framework, database or existing infrastructure.
+
+If BellisTrips uses Firebase, retain the existing Firebase architecture unless there is a compelling technical reason to change it.
+
+For Firebase implementations, use appropriate:
+
+- Firebase Authentication.
+- Cloud Firestore or the existing database.
+- Cloud Functions.
+- Firebase Storage.
+- Firebase Cloud Messaging.
+- Firestore Security Rules.
+
+If another backend is already in use, implement equivalent secure functionality within that architecture.
+
+Database integrity
+
+Ensure:
+
+- Proper customer-order relationships.
+- Proper product-restaurant relationships.
+- Accurate cart calculations.
+- Secure payment records.
+- Reward ledger integrity.
+- Unique order identifiers.
+- Consistent order statuses.
+- Accurate timestamps.
+- Proper audit logs.
+
+Never store sensitive administrator credentials or secret API keys in frontend code.
+
+Never trust client-side calculations for payments, rewards or delivery charges.
+
+---
+
+PART 9: PERFORMANCE AND USER EXPERIENCE
+
+The new application must remain fast and reliable.
+
+Implement:
+
+- Optimized images.
+- Lazy loading.
+- Efficient database queries.
+- Pagination where necessary.
+- Caching where appropriate.
+- Responsive layouts.
+- Smooth navigation.
+- Clear error handling.
+- Secure authentication.
+- Accessible controls.
+- Proper loading indicators.
+
+Avoid excessive animations that slow down low-end Android devices.
+
+Ensure the application works well on ordinary Kenyan mobile networks.
+
+---
+
+PART 10: TESTING AND QUALITY ASSURANCE
+
+Do not declare the project complete simply because the screens look attractive.
+
+Test the actual functionality.
+
+Customer tests
+
+- Register and log in.
+- Browse restaurants.
+- Search for meals.
+- Open meal details.
+- Add meals to cart.
+- Update quantities.
+- Complete checkout.
+- Submit an order.
+- Track an order.
+- Receive notifications.
+- View rewards.
+- View order history.
+- Request errands.
+- Use referral functionality.
+
+Reward security tests
+
+Test the following scenarios:
+
+1. A customer places an order. Confirm that no available points are credited.
+2. An order is delivered. Confirm that 5 points enter pending status.
+3. Admin approves the reward. Confirm that exactly 5 points are credited.
+4. The same approval request is submitted twice. Confirm that no duplicate points are issued.
+5. A customer attempts to approve their own reward. The operation must be rejected.
+6. A customer attempts to modify their wallet balance. The operation must be rejected.
+7. Admin rejects a reward. Confirm that available points remain unchanged.
+8. An order is cancelled. Confirm that no eligible reward is issued.
+9. An administrator reverses a reward. Confirm that a traceable reversal is recorded.
+10. A referral is submitted repeatedly. Confirm that duplicate referral rewards cannot be issued.
+
+Final quality requirements
+
+- No broken navigation.
+- No non-functional buttons.
+- No duplicated food images.
+- No fake statistics.
+- No fake customer reviews.
+- No hardcoded customer balances.
+- No automatic reward crediting on order placement.
+- No unauthorized administrator actions.
+- No misleading order statuses.
+- No inconsistent pricing.
+- No unfinished pages.
+
+---
+
+PART 11: IMPLEMENTATION INSTRUCTIONS
+
+Work directly on the existing BellisTrips project.
+
+Do not merely give me a design proposal, sample screenshots, static mockups or a list of suggestions.
+
+Actually implement the redesign and system upgrades.
+
+Follow this sequence:
+
+PHASE 1: Audit the existing project and identify all pages, features, backend services and security weaknesses.
+
+PHASE 2: Establish the new design system based on Screenshot 1.
+
+PHASE 3: Redesign every customer-facing page.
+
+PHASE 4: Replace duplicated and artificial-looking food images with genuine, properly sourced photographs.
+
+PHASE 5: Rebuild the rewards architecture and administrator approval workflow.
+
+PHASE 6: Improve the admin dashboard and permissions.
+
+PHASE 7: Implement notifications and additional features.
+
+PHASE 8: Test the complete customer and administrator journeys.
+
+PHASE 9: Resolve errors and verify production readiness.
+
+Do not remove existing working functionality simply because it is not visible in the screenshots.
+
+Do not replace working integrations with fake or simulated implementations.
+
+If a feature requires unavailable credentials, external services or additional configuration, identify that requirement clearly instead of pretending it has been implemented.
+
+Do not stop after implementing the homepage. Continue until all identified pages and critical workflows have been addressed.
+
+At the end, provide a concise implementation report showing:
+
+- Pages redesigned.
+- Features added.
+- Images replaced.
+- Backend changes.
+- Reward security improvements.
+- Admin dashboard improvements.
+- Tests performed.
+- Outstanding configuration requirements.
+
+FINAL CREATIVE DIRECTION
+
+I want BellisTrips to look and feel like a serious, premium, professionally funded technology startup.
+
+The first reference screenshot is the design standard.
+
+The existing BellisTrips screenshots are the functional reference.
+
+The new application must combine the visual excellence of the first design with the actual Kenyan campus delivery services of BellisTrips.
+
+Remember:
+
+BELLISTRIPS — FOOD. ERRANDS. CAMPUS LIFE.
+
+Make it beautiful. Make it intuitive. Make it reliable. Make it secure.
+
+Most importantly, make it feel like a real product designed by an experienced professional product team, not a generic AI-generated application.

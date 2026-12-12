@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0E0D0C"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="url(#amberGrad)" opacity="0.14"/>
+  <rect x="64" y="64" width="384" height="384" rx="84" fill="url(#amberGrad)"/>
+  <path d="M168 184h76c34 0 56 18 56 44 0 18-10 31-26 37 20 6 33 21 33 42 0 30-24 49-62 49h-77V184zm36 30v40h34c16 0 26-7 26-20s-10-20-26-20h-34zm0 68v44h39c18 0 28-8 28-22s-10-22-28-22h-39zm108-68h-44v-30h124v30h-44v142h-36V214z" fill="#12100E"/>
+  <defs>
+    <linearGradient id="amberGrad" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "BellisTrips Commercial Studio",
+  "description": "30-second high-energy TikTok and Reels commercial player, synchronized storyboard, and WhatsApp instant ordering for BellisTrips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
